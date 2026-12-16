@@ -5,7 +5,7 @@
 use oxidizedgraph::prelude::*;
 
 fn main() -> anyhow::Result<()> {
-    let repo = "lornu-ai/oxidizedgraph";
+    let repo = "oxidizedgraph-dev/oxidizedgraph";
 
     let mut index = RepositoryIndex::new();
     index.index_documents([

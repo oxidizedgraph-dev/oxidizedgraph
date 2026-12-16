@@ -34,13 +34,13 @@ async fn main() -> anyhow::Result<()> {
         CrossRepoChangeGraph::new("issue-27", "run-epic9").with_plan_id("plan-cross-repo");
     change_graph.add_change(RepoChange::new(
         "infra",
-        "lornu-ai/infra-code",
+        "oxidizedgraph-dev/infra-example",
         "Publish shared Terraform module",
     ));
     change_graph.add_change(
         RepoChange::new(
             "graph",
-            "lornu-ai/oxidizedgraph",
+            "oxidizedgraph-dev/oxidizedgraph",
             "Consume updated deploy overlay",
         )
         .depends_on("infra"),
@@ -48,13 +48,13 @@ async fn main() -> anyhow::Result<()> {
 
     let ci_signals = vec![
         CiCheckSignal::new(
-            "lornu-ai/infra-code",
+            "oxidizedgraph-dev/infra-example",
             "validate",
             "kustomize build",
             CiConclusion::Success,
         ),
         CiCheckSignal::new(
-            "lornu-ai/oxidizedgraph",
+            "oxidizedgraph-dev/oxidizedgraph",
             "validate",
             "cargo test",
             CiConclusion::Success,

@@ -1,16 +1,13 @@
 //! Governance: role-scoped guidance parsed from the master manifest.
 //!
-//! This module is the foundation slice of [issue #31][issue] and the Phase 2
-//! EPIC2 role-orchestration slice for [issue #18][roadmap]. It provides:
+//! This module is the governance foundation slice and the Phase 2
+//! EPIC2 role-orchestration slice. It provides:
 //!
 //! - [`AgentRole`] and tag-block parsing (`parser`, `roles`)
 //! - [`GovernanceNode`] for applying manifest guidance to [`AgentState`]
 //! - Role routing primitives ([`RoleRouterNode`], [`RoleHandoffNode`])
 //! - Per-role tool restrictions via [`tool_policy_for_role`]
 //! - Symlink sync, agent discovery, and compliance validation (Epic #30)
-//!
-//! [issue]: https://github.com/lornu-ai/oxidizedgraph/issues/31
-//! [roadmap]: https://github.com/lornu-ai/oxidizedgraph/issues/18
 //!
 //! # Quick start
 //!

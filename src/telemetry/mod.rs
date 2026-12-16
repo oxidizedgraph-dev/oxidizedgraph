@@ -1,6 +1,6 @@
-//! Agent-invocation telemetry for usage-based billing (lornu-ai/plans#24).
+//! Agent-invocation telemetry for usage-based billing.
 //!
-//! Lornu bills per agent action, so every time a DAG agent node finishes
+//! oxidizedgraph bills per agent action, so every time a DAG agent node finishes
 //! executing we publish an `AGENT_INVOCATION` telemetry event. This module
 //! provides:
 //!
