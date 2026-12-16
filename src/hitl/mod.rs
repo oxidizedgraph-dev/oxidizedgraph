@@ -1,6 +1,6 @@
 //! Human-in-the-loop controls for high-trust autonomous workflows.
 //!
-//! EPIC8 baseline for [issue #26](https://github.com/lornu-ai/oxidizedgraph/issues/26):
+//! EPIC8 baseline:
 //! approval checkpoints, operator decisions, explainability payloads, and
 //! immutable approval audit events.
 

@@ -154,7 +154,7 @@ fn benchmark_context_pack(c: &mut Criterion) {
     let retrieval = (0..16)
         .map(|idx| {
             let doc = RepositoryDocument::source(
-                "lornu-ai/oxidizedgraph",
+                "oxidizedgraph-dev/oxidizedgraph",
                 format!("src/module-{idx}.rs"),
                 format!("context pack benchmark content {idx}"),
             )
@@ -171,7 +171,7 @@ fn benchmark_context_pack(c: &mut Criterion) {
             EpisodicMemory::new(
                 format!("task-{idx}"),
                 format!("run-{idx}"),
-                "lornu-ai/oxidizedgraph",
+                "oxidizedgraph-dev/oxidizedgraph",
                 "Recorded a previous run for context packing.",
                 if idx % 2 == 0 {
                     RunOutcome::Success
@@ -186,7 +186,7 @@ fn benchmark_context_pack(c: &mut Criterion) {
             DecisionMemory::new(
                 format!("decision-{idx}"),
                 format!("task-{idx}"),
-                "lornu-ai/oxidizedgraph",
+                "oxidizedgraph-dev/oxidizedgraph",
                 "use graph execution",
                 "Reduce allocations in the execution hot path.",
             )

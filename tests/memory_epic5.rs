@@ -2,7 +2,7 @@
 
 use oxidizedgraph::prelude::*;
 
-const REPO: &str = "lornu-ai/oxidizedgraph";
+const REPO: &str = "oxidizedgraph-dev/oxidizedgraph";
 
 #[test]
 fn epic5_retrieval_ranks_relevant_symbols() {

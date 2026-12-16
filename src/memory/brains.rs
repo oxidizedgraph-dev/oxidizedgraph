@@ -251,7 +251,7 @@ mod tests {
     fn sample_request() -> ContextPackRequest {
         ContextPackRequest {
             brain_id: "lornu-default".to_string(),
-            repo: "lornu-ai/oxidizedgraph".to_string(),
+            repo: "oxidizedgraph-dev/oxidizedgraph".to_string(),
             thread_id: "thread-1".to_string(),
             run_id: None,
             task_id: None,
@@ -266,7 +266,7 @@ mod tests {
     fn request_serializes_to_the_brains_contract() {
         let v = serde_json::to_value(sample_request()).unwrap();
         assert_eq!(v["brain_id"], "lornu-default");
-        assert_eq!(v["repo"], "lornu-ai/oxidizedgraph");
+        assert_eq!(v["repo"], "oxidizedgraph-dev/oxidizedgraph");
         assert_eq!(v["thread_id"], "thread-1");
         assert_eq!(v["goal"], "Fix the PR pipeline");
         assert_eq!(v["risk_level"], "write");

@@ -15,7 +15,7 @@ use std::collections::{HashMap, HashSet};
 pub struct RepositoryDocument {
     /// Stable document identifier. Use a path, symbol path, or content hash.
     pub id: String,
-    /// Repository name, for example `lornu-ai/oxidizedgraph`.
+    /// Repository name, for example `oxidizedgraph-dev/oxidizedgraph`.
     pub repo: String,
     /// Repository-relative file path.
     pub path: String,
@@ -714,7 +714,7 @@ mod tests {
     use super::*;
 
     fn doc(path: &str, content: &str) -> RepositoryDocument {
-        RepositoryDocument::source("lornu-ai/oxidizedgraph", path, content)
+        RepositoryDocument::source("oxidizedgraph-dev/oxidizedgraph", path, content)
     }
 
     #[test]
@@ -757,14 +757,14 @@ mod tests {
         store.record_episode(EpisodicMemory::new(
             "issue-23",
             "run-1",
-            "lornu-ai/oxidizedgraph",
+            "oxidizedgraph-dev/oxidizedgraph",
             "Tried vector retrieval before indexing existed.",
             RunOutcome::Failure,
         ));
         store.record_episode(EpisodicMemory::new(
             "issue-23",
             "run-2",
-            "lornu-ai/oxidizedgraph",
+            "oxidizedgraph-dev/oxidizedgraph",
             "Added deterministic lexical retrieval.",
             RunOutcome::Success,
         ));
@@ -772,7 +772,7 @@ mod tests {
             DecisionMemory::new(
                 "decision-1",
                 "issue-23",
-                "lornu-ai/oxidizedgraph",
+                "oxidizedgraph-dev/oxidizedgraph",
                 "Use lexical retrieval first",
                 "It avoids a mandatory vector database for local agents.",
             )
@@ -795,14 +795,14 @@ mod tests {
         let episode = EpisodicMemory::new(
             "issue-23",
             "run-1",
-            "lornu-ai/oxidizedgraph",
+            "oxidizedgraph-dev/oxidizedgraph",
             "previous failed attempt should be considered",
             RunOutcome::Failure,
         );
         let decision = DecisionMemory::new(
             "decision-1",
             "issue-23",
-            "lornu-ai/oxidizedgraph",
+            "oxidizedgraph-dev/oxidizedgraph",
             "keep prompt compact",
             "budgeted context avoids overflowing model limits",
         );

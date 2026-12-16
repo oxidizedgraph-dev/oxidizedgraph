@@ -1,9 +1,7 @@
 //! In-memory decision store for tests and single-process agents.
 //!
-//! Data is lost when the process exits — for durable storage, enable the
-//! `data-mesh` feature and use [`DataMeshDecisionStore`].
-//!
-//! [`DataMeshDecisionStore`]: super::DataMeshDecisionStore
+//! Data is lost when the process exits. For durable storage, implement
+//! [`DecisionStore`](super::DecisionStore) for your own backend.
 
 use async_trait::async_trait;
 use std::collections::HashMap;

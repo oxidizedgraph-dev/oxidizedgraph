@@ -1,4 +1,4 @@
-//! Integration tests for agent-invocation telemetry (lornu-ai/plans#24).
+//! Integration tests for agent-invocation telemetry.
 //!
 //! Covers the four acceptance criteria:
 //!  1. Every workflow node execution triggers a telemetry event capture.

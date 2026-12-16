@@ -26,7 +26,7 @@ pub enum RepoChangeStatus {
 pub struct RepoChange {
     /// Stable change identifier within the graph.
     pub id: String,
-    /// Repository slug (e.g. `lornu-ai/oxidizedgraph`).
+    /// Repository slug (e.g. `oxidizedgraph-dev/oxidizedgraph`).
     pub repo: String,
     /// Human-readable summary of the change.
     pub description: String,
