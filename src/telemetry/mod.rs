@@ -20,7 +20,7 @@
 //!
 //! The recorder reads billing identity from [`AgentState`] context:
 //!
-//! - `tenant_id` — reuses [`CTX_TENANT_ID`](crate::enterprise::CTX_TENANT_ID).
+//! - `tenant_id` — reuses [`CTX_TENANT_ID`].
 //! - `agent_id` — [`CTX_AGENT_ID`], falling back to the run id.
 //! - `runtime_type` — [`CTX_RUNTIME_TYPE`] (`"CPU"` / `"GPU"`), defaulting to
 //!   CPU.

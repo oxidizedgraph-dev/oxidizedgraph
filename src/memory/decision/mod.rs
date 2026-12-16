@@ -10,9 +10,9 @@
 //!
 //! - [`MemoryDecisionStore`] — in-memory, always available. Suitable for
 //!   tests and single-process agents.
-//! - [`DataMeshDecisionStore`] — data-mesh-backed (data-mesh standard
-//!   offering, via `data-mesh-client`), gated by the
-//!   `data-mesh` feature. Suitable for production swarms when mesh is in use.
+//!
+//! This release ships no durable store. Implement [`DecisionStore`] for
+//! your own backend when decisions must survive a restart.
 //!
 //! # Example
 //!

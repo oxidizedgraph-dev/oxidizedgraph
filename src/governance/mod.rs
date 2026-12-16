@@ -4,7 +4,7 @@
 //! EPIC2 role-orchestration slice. It provides:
 //!
 //! - [`AgentRole`] and tag-block parsing (`parser`, `roles`)
-//! - [`GovernanceNode`] for applying manifest guidance to [`AgentState`]
+//! - [`GovernanceNode`] for applying manifest guidance to [`AgentState`](crate::state::AgentState)
 //! - Role routing primitives ([`RoleRouterNode`], [`RoleHandoffNode`])
 //! - Per-role tool restrictions via [`tool_policy_for_role`]
 //! - Symlink sync, agent discovery, and compliance validation (Epic #30)
