@@ -30,11 +30,12 @@ async fn main() -> anyhow::Result<()> {
         .add_edge_to_end("blocked")
         .compile()?;
 
+    // "example-org/infra" is a placeholder for an infrastructure repo; nothing is fetched.
     let mut change_graph =
         CrossRepoChangeGraph::new("issue-27", "run-epic9").with_plan_id("plan-cross-repo");
     change_graph.add_change(RepoChange::new(
         "infra",
-        "oxidizedgraph-dev/infra-example",
+        "example-org/infra",
         "Publish shared Terraform module",
     ));
     change_graph.add_change(
@@ -48,7 +49,7 @@ async fn main() -> anyhow::Result<()> {
 
     let ci_signals = vec![
         CiCheckSignal::new(
-            "oxidizedgraph-dev/infra-example",
+            "example-org/infra",
             "validate",
             "kustomize build",
             CiConclusion::Success,
